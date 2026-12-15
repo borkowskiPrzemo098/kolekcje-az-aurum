@@ -37,9 +37,44 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
 .ak-top__tel b{display:block;font-size:1.08rem;line-height:1.2;white-space:nowrap;font-variant-numeric:tabular-nums}
 .ak-top__tel small{display:block;font-size:.82rem;line-height:1.3;color:var(--mut);white-space:nowrap}
 
-.ak-page .ak-hero{padding:clamp(34px,4.5vw,68px) 0 clamp(30px,3.5vw,52px)}
-.ak-hero__head{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px 56px;align-items:end;margin-bottom:clamp(26px,3.4vw,50px)}
-.ak-hero__head p{color:var(--mut);max-width:44ch;font-size:1.08rem;padding-bottom:.35em}
+.ak-page .ak-film{position:relative;height:min(calc(100svh - 170px),44vw);min-height:440px;overflow:hidden;background:#17130f;color:#fff}
+.ak-film__v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ak-film::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 50% 50%,rgba(10,7,4,.58),rgba(10,7,4,.16) 100%);pointer-events:none}
+.ak-film__t{position:absolute;inset:0;z-index:1;display:grid;place-items:center;padding:0 18px}
+.ak-page .ak-film h1{color:#fff;text-align:center;font-size:clamp(2.1rem,5.600vw,5.4rem);text-shadow:0 1px 3px rgba(0,0,0,.35),0 2px 30px rgba(0,0,0,.6)}
+.ak-page .ak-film__b{position:absolute;right:clamp(14px,2vw,28px);bottom:clamp(14px,2vw,26px);z-index:2;width:46px;height:46px;padding:11px;border:1px solid rgba(255,255,255,.65);border-radius:50%;background:rgba(20,14,8,.4);color:#fff;cursor:pointer;line-height:0}
+.ak-film__b:hover{background:#fff;color:var(--navy)}
+.ak-film__b:focus-visible{outline:3px solid var(--gold-l);outline-offset:3px}
+.ak-film__b .p2,.ak-film__b.off .p1{display:none}.ak-film__b.off .p2{display:block}
+.ak-page .ak-lead{padding:clamp(44px,6vw,92px) 0}
+.ak-page .ak-lead p{font-family:var(--disp);font-size:clamp(1.45rem,2.700vw,2.35rem);line-height:1.32!important;color:var(--navy);text-align:center;max-width:26em;margin-inline:auto;text-wrap:balance}
+
+.ak-page .ak-rv{position:relative}
+.ak-page .ak-rv.on{height:calc(var(--n)*100vh);height:calc(var(--n)*100lvh)}
+.ak-rv.on .ak-rv__s{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;background:var(--bg)}
+.ak-rv__c{position:relative;height:100vh;padding:20px;background:var(--bg)}
+.ak-rv.on .ak-rv__c{position:absolute;inset:0;height:auto;will-change:clip-path}
+.ak-page .ak-rv__c>a{position:relative;display:block;height:100%;overflow:hidden;color:#fff;background:#17130f}
+.ak-page .ak-rv__c img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s cubic-bezier(.16,1,.3,1)}
+.ak-rv__c picture{display:block;height:100%}
+.ak-rv__c>a:hover img{transform:scale(1.025)}
+.ak-rv__c>a::after{content:"";position:absolute;inset:0;background:radial-gradient(62% 84% at 0 100%,rgba(8,6,4,.84),rgba(8,6,4,.5) 45%,rgba(8,6,4,0) 78%)}
+.ak-rv__t{position:absolute;z-index:1;left:clamp(24px,6.800vw,130px);bottom:clamp(54px,11vh,120px);max-width:min(460px,30vw);transition:transform .9s cubic-bezier(.16,1,.3,1),opacity .6s}
+.ak-rv.on .ak-rv__c.wait .ak-rv__t{transform:translateY(120px);opacity:0}
+.ak-page .ak-rv h3{color:#fff;font-size:clamp(2.1rem,3.500vw,3.2rem);line-height:1.08!important}
+.ak-page .ak-rv__t p{font-size:1.15rem;margin-top:10px;color:#fff}
+.ak-page .ak-rv__t .ak-rv__m{font-size:1rem;margin-top:4px;color:#f1dfb7}
+.ak-rv__l{display:inline-flex;align-items:center;gap:10px;margin-top:20px;font-weight:700;font-size:1.06rem;border-bottom:2px solid var(--gold-l);padding-bottom:5px}
+.ak-rv__c>a:hover .ak-arr{transform:translateX(5px)}
+.ak-page .ak-rv__c>a:focus-visible{outline-offset:-8px;outline-color:#fff}
+.ak-rv__d{display:none;position:absolute;z-index:20;right:clamp(30px,4.500vw,84px);top:50%;transform:translateY(-50%);gap:8px}
+.ak-rv.on .ak-rv__d{display:grid}
+.ak-rv__d i{display:block;width:3px;height:20px;background:rgba(255,255,255,.55);box-shadow:0 0 5px rgba(0,0,0,.35);transition:height .4s,background .4s}
+.ak-rv__d i.a{height:48px;background:#fff}
+
+.ak-page .ak-all{padding:clamp(56px,7vw,104px) 0;scroll-margin-top:0}
+.ak-page .ak-all h2{margin-bottom:clamp(24px,3vw,40px)}
+.ak-sc__fa{display:block;margin-top:6px;color:var(--mut);font-size:.98rem;line-height:1.5}
 .ak-page .ak-scs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3vw,44px) clamp(14px,1.7vw,24px)}
 .ak-page .ak-sc{display:block;color:var(--navy)}
 .ak-sc__pic{position:relative;display:grid;place-items:center;aspect-ratio:8/7;overflow:hidden;background:#17130f url(img/zamsz.webp) center/cover}
@@ -52,29 +87,6 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
 .ak-sc__cap b{font-family:var(--disp);font-weight:400;font-size:clamp(1.25rem,1.9vw,1.62rem);line-height:1.2;text-decoration:underline transparent;text-decoration-thickness:1px;text-underline-offset:6px;transition:text-decoration-color .3s}
 .ak-sc:hover .ak-sc__cap b{text-decoration-color:var(--gold)}
 .ak-sc__cap span{color:#755210;font-weight:700;font-size:1.08rem;line-height:1.3;white-space:nowrap;font-variant-numeric:tabular-nums}
-
-.ak-list{padding:clamp(36px,4.500vw,64px) 0 clamp(56px,7vw,104px);scroll-margin-top:10px}
-.ak-page .ak-list h2{margin-bottom:clamp(24px,3vw,40px)}
-.ak-kol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:stretch;border-top:1px solid var(--line);padding:clamp(22px,2.600vw,36px) 0;gap:clamp(22px,4.500vw,68px)}
-.ak-kol:last-child{border-bottom:1px solid var(--line)}
-.ak-kol:nth-of-type(even) .ak-kol__pic{order:2}
-.ak-kol:nth-of-type(even){grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}
-.ak-kol__pic{display:grid;place-items:center;min-height:380px;padding:30px;border-radius:6px;overflow:hidden;background:radial-gradient(80% 90% at 35% 18%,color-mix(in srgb,var(--k) 78%,#fff) 0,var(--k) 52%,color-mix(in srgb,var(--k) 62%,#000) 100%)}
-.ak-kol__pic img{width:min(300px,74%)!important;filter:drop-shadow(0 26px 22px rgba(0,0,0,.5));transition:transform .7s cubic-bezier(.16,1,.3,1)}
-.ak-kol__pic--sztabka img{width:min(400px,88%)!important}
-.ak-kol__pic--karta img{width:auto!important;height:310px!important}
-.ak-kol__pic:hover img{transform:scale(1.05) rotate(-2deg)}
-.ak-kol__txt{display:flex;flex-direction:column;justify-content:center;padding-block:6px}
-.ak-page .ak-kol h3{font-size:clamp(1.8rem,2.900vw,2.5rem);line-height:1.1!important}
-.ak-page .ak-kol__hook{margin-top:8px;font-size:1.16rem;font-weight:700;color:var(--k);line-height:1.4}
-.ak-page .ak-kol__desc{margin-top:12px;color:var(--mut);max-width:56ch}
-.ak-page .ak-kol__facts{margin-top:16px;display:grid;gap:5px;font-size:1rem}
-.ak-kol__facts li{position:relative;padding-left:20px!important}
-.ak-page .ak-kol__facts li::before{display:block;content:"";position:absolute;left:0;top:.56em;width:8px;height:8px;border-radius:50%;background:var(--gold)}
-.ak-kol__buy{display:flex;flex-direction:column;align-items:flex-start;gap:18px;margin-top:22px}
-.ak-kol__price{display:flex;align-items:center;gap:16px}
-.ak-kol__price b{font-family:var(--disp);font-weight:400;font-size:2.7rem;line-height:1!important;color:var(--navy);white-space:nowrap}
-.ak-kol__price>span{white-space:nowrap;font-size:.95rem;line-height:1.4;color:var(--mut)}
 
 .ak-how{background:var(--soft);padding:clamp(52px,6.500vw,96px) 0}
 .ak-page .ak-how h2{margin-bottom:clamp(26px,3vw,44px)}
@@ -115,31 +127,24 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
 .ak-page .ak-pays img{height:30px;width:auto}
 
 @media (max-width:900px){
-.ak-hero__head{grid-template-columns:1fr}
 .ak-sc__cap b{flex-basis:100%}
-.ak-kol,.ak-kol:nth-of-type(even){grid-template-columns:minmax(0,1fr)}
-.ak-kol:nth-of-type(even) .ak-kol__pic{order:0}
-.ak-kol__pic{min-height:320px}.ak-kol__pic--karta img{height:270px!important}
 .ak-how ol{grid-template-columns:1fr}
 }
+@media (max-aspect-ratio:3/2){
+.ak-rv__t{max-width:460px;bottom:clamp(40px,6vh,70px)}.ak-rv__c>a::after{background:linear-gradient(0deg,rgba(8,6,4,.9),rgba(8,6,4,.62) 30%,rgba(8,6,4,0) 54%)}
+}
 @media (max-width:600px){
+.ak-page .ak-film{height:min(calc(100svh - 150px),125vw);min-height:400px}
+.ak-rv__c{padding:10px}.ak-rv__t{left:22px;right:40px;bottom:48px}.ak-rv__d{right:22px;top:26px;transform:none;gap:5px}.ak-rv__d i{height:12px}.ak-rv__d i.a{height:28px}.ak-page .ak-rv h3{font-size:1.95rem}.ak-page .ak-rv__t p{font-size:1.08rem}
 .ak-page h1{font-size:clamp(1.95rem,9.3vw,2.35rem)}
-.ak-page .ak-kol__price b{font-size:2.35rem}.ak-page .ak-kol__price{gap:12px}.ak-page .ak-kol__price>span{font-size:.88rem}
 .ak-page{font-size:17px!important}
 .ak-top__in{min-height:68px;gap:12px}.ak-top__logo img{width:138px}
 .ak-page .ak-top__cta{display:none}.ak-top__tel small{display:none}.ak-top__tel b{font-size:1rem}.ak-top__tel svg{width:20px;height:20px}
-.ak-page .ak-hero{padding-top:26px}
 .ak-page .ak-scs{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}
 .ak-sc__cap{padding-top:10px}.ak-sc__cap b{font-size:1.14rem;flex-basis:100%}.ak-sc__cap span{font-size:1rem}
 .ak-sc__pic{aspect-ratio:1/1}.ak-page .ak-sc--kolo .ak-sc__pic img{height:72%}.ak-page .ak-sc--sztabka .ak-sc__pic img{width:82%}
 .ak-page .ak-gw__pts{grid-template-columns:1fr}
-.ak-hero__head p{font-size:1rem}
-.ak-kol__pic{min-height:270px;padding:22px}.ak-kol__pic--karta img{height:228px!important}.ak-kol__pic--kolo img{width:220px!important}
-.ak-page .ak-kol .ak-btn{width:100%}
 .ak-page .ak-part__g img{height:36px}.ak-part__g{gap:40px;padding-right:40px!important}
-}
-@media (max-width:420px){
-.ak-page .ak-kol__price{flex-direction:column;align-items:flex-start;gap:8px}.ak-page .ak-kol__price>span{font-size:.94rem}
 }
 @media (prefers-reduced-motion:reduce){.ak-page *{transition:none!important}.ak-part__t{animation:none}.ak-part__v{overflow-x:auto}}
 </style></head><body>
@@ -150,114 +155,74 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
   <a class="ak-btn ak-btn--s ak-top__cta" href="#kolekcje">Wybierz kolekcję</a>
 </div></div>
 
-<section class="ak-hero" aria-labelledby="ak-h1">
-  <div class="ak-wrap ak-hero__head">
-    <h1 id="ak-h1">Sześć kolekcji.<br>Od której zaczniesz?</h1>
-    <p>Wybierz temat bliski Tobie albo osobie, którą chcesz obdarować. Pierwszy numizmat zamawiasz dziś, kolejne przychodzą raz w&nbsp;miesiącu.</p>
-  </div>
-  <div class="ak-wrap"><ul class="ak-scs" aria-label="Kolekcje">
-        <li><a class="ak-sc ak-sc--kolo" href="https://azaurum.pl/kolekcja_classic_auto,44">
-          <span class="ak-sc__pic"><img src="img/fiat.webp" alt="Medal Fiat 126p z czerwonym Maluchem, platerowany złotem" width="818" height="820" fetchpriority="high"></span>
-          <span class="ak-sc__cap"><b>Classic Auto</b><span>od 99&nbsp;zł</span></span></a></li>
-        <li><a class="ak-sc ak-sc--sztabka" href="https://azaurum.pl/historia_zlotych_euro,35">
-          <span class="ak-sc__pic"><img src="img/euro.webp" alt="Złota moneta Watykan 2002 z Janem Pawłem II" width="820" height="489" fetchpriority="high"></span>
-          <span class="ak-sc__cap"><b>Historia Złotych Euro</b><span>od 259&nbsp;zł</span></span></a></li>
-        <li><a class="ak-sc ak-sc--kolo" href="https://azaurum.pl/250_lat_usa,37">
-          <span class="ak-sc__pic"><img src="img/usa.webp" alt="Złota moneta Statua Wolności z kolekcji 250 lat USA" width="820" height="816" fetchpriority="high"></span>
-          <span class="ak-sc__cap"><b>250&nbsp;lat USA</b><span>od 259&nbsp;zł</span></span></a></li>
-        <li><a class="ak-sc ak-sc--karta" href="https://azaurum.pl/10przykazan,38">
-          <span class="ak-sc__pic"><img src="img/dekalog.webp" alt="Złoty numizmat z pierwszym przykazaniem" width="584" height="820" fetchpriority="high"></span>
-          <span class="ak-sc__cap"><b>Dziesięć Przykazań</b><span>od 299&nbsp;zł</span></span></a></li>
-        <li><a class="ak-sc ak-sc--kolo" href="https://azaurum.pl/magia_zlota,42">
-          <span class="ak-sc__pic"><img src="img/magia.webp" alt="Złota moneta Bursztynowa Komnata z orłem" width="820" height="818" fetchpriority="high"></span>
-          <span class="ak-sc__cap"><b>Magia Złota</b><span>od 429&nbsp;zł</span></span></a></li>
-        <li><a class="ak-sc ak-sc--karta" href="https://azaurum.pl/zloto_na_szczescie,33">
-          <span class="ak-sc__pic"><img src="img/koniczyna.webp" alt="Złota sztabka Koniczynka na szczęście" width="483" height="820" fetchpriority="high"></span>
-          <span class="ak-sc__cap"><b>Złoto na Szczęście</b><span>od 429&nbsp;zł</span></span></a></li>
-  </ul></div>
+<section class="ak-film" aria-labelledby="ak-h1">
+  <video class="ak-film__v" autoplay muted loop playsinline preload="auto" poster="img/film-plakat.webp" aria-hidden="true" tabindex="-1">
+    <source media="(max-width:700px)" src="img/film-pion.mp4" type="video/mp4"><source src="img/film.mp4" type="video/mp4"></video>
+  <div class="ak-film__t"><h1 id="ak-h1">Sześć kolekcji.<br>Od której zaczniesz?</h1></div>
+  <button class="ak-film__b" type="button" aria-label="Zatrzymaj film"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path class="p2" d="M8 5l11 7-11 7z" fill="currentColor"/></svg></button>
 </section>
 
-<section class="ak-list" id="kolekcje" aria-labelledby="ak-h2">
+<section class="ak-lead"><div class="ak-wrap"><p>Wybierz temat bliski Tobie albo osobie, którą chcesz obdarować. Pierwszy numizmat zamawiasz dziś, kolejne przychodzą raz w&nbsp;miesiącu.</p></div></section>
+
+<section class="ak-rv" style="--n:6" aria-label="Sześć kolekcji, jedna po drugiej">
+  <div class="ak-rv__s">
+      <article class="ak-rv__c" style="z-index:1"><a href="https://azaurum.pl/kolekcja_classic_auto,44">
+        <picture><source media="(max-aspect-ratio:1/1)" srcset="img/sceneria-classic-pion.webp"><img src="img/sceneria-classic.webp" alt="Medal Fiat 126p z czerwonym Maluchem, platerowany złotem" width="2304" height="1296"></picture>
+        <div class="ak-rv__t"><h3>Classic Auto</h3><p>Auta, którymi jeździła cała Polska</p><p class="ak-rv__m">Medal z&nbsp;miedzi, platerowany czystym złotem<br>od&nbsp;99&nbsp;zł</p><span class="ak-rv__l">Zobacz kolekcję<svg class="ak-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a></article>
+      <article class="ak-rv__c" style="z-index:2"><a href="https://azaurum.pl/historia_zlotych_euro,35">
+        <picture><source media="(max-aspect-ratio:1/1)" srcset="img/sceneria-euro-pion.webp"><img src="img/sceneria-euro.webp" alt="Złota moneta Watykan 2002 z Janem Pawłem II" width="2304" height="1296" loading="lazy"></picture>
+        <div class="ak-rv__t"><h3>Historia Złotych Euro</h3><p>Pierwsze złote euro z&nbsp;Janem Pawłem II</p><p class="ak-rv__m">Złoto próby 9999<br>od&nbsp;259&nbsp;zł</p><span class="ak-rv__l">Zobacz kolekcję<svg class="ak-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a></article>
+      <article class="ak-rv__c" style="z-index:3"><a href="https://azaurum.pl/250_lat_usa,37">
+        <picture><source media="(max-aspect-ratio:1/1)" srcset="img/sceneria-usa-pion.webp"><img src="img/sceneria-usa.webp" alt="Złota moneta Statua Wolności z kolekcji 250 lat USA" width="2304" height="1296" loading="lazy"></picture>
+        <div class="ak-rv__t"><h3>250&nbsp;lat USA</h3><p>Ćwierć tysiąclecia Ameryki w&nbsp;złocie</p><p class="ak-rv__m">Złoto próby 999<br>od&nbsp;259&nbsp;zł</p><span class="ak-rv__l">Zobacz kolekcję<svg class="ak-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a></article>
+      <article class="ak-rv__c" style="z-index:4"><a href="https://azaurum.pl/10przykazan,38">
+        <picture><source media="(max-aspect-ratio:1/1)" srcset="img/sceneria-dekalog-pion.webp"><img src="img/sceneria-dekalog.webp" alt="Złoty numizmat z pierwszym przykazaniem" width="2304" height="1296" loading="lazy"></picture>
+        <div class="ak-rv__t"><h3>Dziesięć Przykazań</h3><p>Dekalog zapisany w&nbsp;złocie</p><p class="ak-rv__m">Złoto próby 999<br>od&nbsp;299&nbsp;zł</p><span class="ak-rv__l">Zobacz kolekcję<svg class="ak-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a></article>
+      <article class="ak-rv__c" style="z-index:5"><a href="https://azaurum.pl/magia_zlota,42">
+        <picture><source media="(max-aspect-ratio:1/1)" srcset="img/sceneria-magia-pion.webp"><img src="img/sceneria-magia.webp" alt="Złota moneta Bursztynowa Komnata z orłem" width="2304" height="1296" loading="lazy"></picture>
+        <div class="ak-rv__t"><h3>Magia Złota</h3><p>Zaginione skarby świata</p><p class="ak-rv__m">Złoto próby 9999<br>od&nbsp;429&nbsp;zł</p><span class="ak-rv__l">Zobacz kolekcję<svg class="ak-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a></article>
+      <article class="ak-rv__c" style="z-index:6"><a href="https://azaurum.pl/zloto_na_szczescie,33">
+        <picture><source media="(max-aspect-ratio:1/1)" srcset="img/sceneria-szczescie-pion.webp"><img src="img/sceneria-szczescie.webp" alt="Złota sztabka Koniczynka na szczęście" width="2304" height="1296" loading="lazy"></picture>
+        <div class="ak-rv__t"><h3>Złoto na Szczęście</h3><p>Pięć złotych talizmanów</p><p class="ak-rv__m">Złoto próby 999,9<br>od&nbsp;429&nbsp;zł</p><span class="ak-rv__l">Zobacz kolekcję<svg class="ak-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a></article>
+    <div class="ak-rv__d" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<section class="ak-all" id="kolekcje" aria-labelledby="ak-h2">
   <div class="ak-wrap">
-    <h2 id="ak-h2">Poznaj każdą z&nbsp;nich</h2>
-      <article class="ak-kol" id="classic" style="--k:#8f2f22">
-        <a class="ak-kol__pic ak-kol__pic--kolo" href="https://azaurum.pl/kolekcja_classic_auto,44" tabindex="-1" aria-hidden="true"><img src="img/fiat.webp" alt="Medal Fiat 126p z czerwonym Maluchem, platerowany złotem" width="818" height="820" loading="lazy"></a>
-        <div class="ak-kol__txt">
-          <h3>Classic Auto</h3>
-          <p class="ak-kol__hook">Auta, którymi jeździła cała Polska</p>
-          <p class="ak-kol__desc">Maluch, Wartburg, Trabant i&nbsp;dziewięć innych legend szos <span class="ak-nw">PRL-u</span>&nbsp;w&nbsp;pełnym kolorze. Prezent, od którego zaczynają się wspomnienia.</p>
-          <ul class="ak-kol__facts"><li>Medal z&nbsp;miedzi, platerowany czystym złotem</li><li>12&nbsp;medali, 40&nbsp;mm, 20&nbsp;g</li><li>3000&nbsp;kolekcji</li></ul>
-          <div class="ak-kol__buy">
-            <p class="ak-kol__price"><b>99&nbsp;zł</b><span>„Fiat 126p” na&nbsp;początek,<br>potem co miesiąc za 149&nbsp;zł</span></p>
-            <a class="ak-btn" href="https://azaurum.pl/kolekcja_classic_auto,44" aria-label="Zobacz kolekcję Classic Auto">Zobacz kolekcję<svg class="ak-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </div>
-      </article>
-      <article class="ak-kol" id="euro" style="--k:#23406b">
-        <a class="ak-kol__pic ak-kol__pic--sztabka" href="https://azaurum.pl/historia_zlotych_euro,35" tabindex="-1" aria-hidden="true"><img src="img/euro.webp" alt="Złota moneta Watykan 2002 z Janem Pawłem II" width="820" height="489" loading="lazy"></a>
-        <div class="ak-kol__txt">
-          <h3>Historia Złotych Euro</h3>
-          <p class="ak-kol__hook">Pierwsze złote euro z&nbsp;Janem Pawłem II</p>
-          <p class="ak-kol__desc">Kolekcja upamiętnia pierwsze złote monety euro krajów Europy. Otwiera ją Watykan 2002 z&nbsp;papieżem Polakiem.</p>
-          <ul class="ak-kol__facts"><li>Złoto próby 9999</li><li>1/200&nbsp;uncji, 15,2&nbsp;×&nbsp;8,6&nbsp;mm</li><li>7500 zestawów na świecie</li></ul>
-          <div class="ak-kol__buy">
-            <p class="ak-kol__price"><b>259&nbsp;zł</b><span>„Watykan 2002” na&nbsp;początek,<br>potem co miesiąc za 329&nbsp;zł</span></p>
-            <a class="ak-btn" href="https://azaurum.pl/historia_zlotych_euro,35" aria-label="Zobacz kolekcję Historia Złotych Euro">Zobacz kolekcję<svg class="ak-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </div>
-      </article>
-      <article class="ak-kol" id="usa" style="--k:#6d1f2b">
-        <a class="ak-kol__pic ak-kol__pic--kolo" href="https://azaurum.pl/250_lat_usa,37" tabindex="-1" aria-hidden="true"><img src="img/usa.webp" alt="Złota moneta Statua Wolności z kolekcji 250 lat USA" width="820" height="816" loading="lazy"></a>
-        <div class="ak-kol__txt">
-          <h3>250&nbsp;lat USA</h3>
-          <p class="ak-kol__hook">Ćwierć tysiąclecia Ameryki w&nbsp;złocie</p>
-          <p class="ak-kol__desc">Statua Wolności, Waszyngton, Kennedy, Kapitol. Monety wybite na 250. rocznicę Deklaracji Niepodległości.</p>
-          <ul class="ak-kol__facts"><li>Złoto próby 999</li><li>12&nbsp;monet, 1/200&nbsp;uncji, 13,92&nbsp;mm</li><li>2500 kompletnych zestawów</li></ul>
-          <div class="ak-kol__buy">
-            <p class="ak-kol__price"><b>259&nbsp;zł</b><span>„Statua Wolności” na&nbsp;początek,<br>potem co miesiąc za 329&nbsp;zł</span></p>
-            <a class="ak-btn" href="https://azaurum.pl/250_lat_usa,37" aria-label="Zobacz kolekcję 250 lat USA">Zobacz kolekcję<svg class="ak-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </div>
-      </article>
-      <article class="ak-kol" id="dekalog" style="--k:#4d4236">
-        <a class="ak-kol__pic ak-kol__pic--karta" href="https://azaurum.pl/10przykazan,38" tabindex="-1" aria-hidden="true"><img src="img/dekalog.webp" alt="Złoty numizmat z pierwszym przykazaniem" width="584" height="820" loading="lazy"></a>
-        <div class="ak-kol__txt">
-          <h3>Dziesięć Przykazań</h3>
-          <p class="ak-kol__hook">Dekalog zapisany w&nbsp;złocie</p>
-          <p class="ak-kol__desc">Dziesięć numizmatów, każdy z&nbsp;jednym przykazaniem. Pamiątka, którą można przekazać dzieciom i&nbsp;wnukom.</p>
-          <ul class="ak-kol__facts"><li>Złoto próby 999</li><li>10&nbsp;numizmatów, 1/200&nbsp;uncji, 30&nbsp;×&nbsp;42&nbsp;mm</li><li>1000 kompletnych zestawów</li></ul>
-          <div class="ak-kol__buy">
-            <p class="ak-kol__price"><b>299&nbsp;zł</b><span>„Pierwsze przykazanie” na&nbsp;początek,<br>kolejne w&nbsp;tej samej cenie</span></p>
-            <a class="ak-btn" href="https://azaurum.pl/10przykazan,38" aria-label="Zobacz kolekcję Dziesięć Przykazań">Zobacz kolekcję<svg class="ak-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </div>
-      </article>
-      <article class="ak-kol" id="magia" style="--k:#5c3618">
-        <a class="ak-kol__pic ak-kol__pic--kolo" href="https://azaurum.pl/magia_zlota,42" tabindex="-1" aria-hidden="true"><img src="img/magia.webp" alt="Złota moneta Bursztynowa Komnata z orłem" width="820" height="818" loading="lazy"></a>
-        <div class="ak-kol__txt">
-          <h3>Magia Złota</h3>
-          <p class="ak-kol__hook">Zaginione skarby świata</p>
-          <p class="ak-kol__desc">Bursztynowa Komnata, Tutanchamon, El Dorado, Złote Runo. Najsłynniejsze legendy o&nbsp;złocie opowiedziane na monetach.</p>
-          <ul class="ak-kol__facts"><li>Złoto próby 9999</li><li>12&nbsp;monet, 1/100&nbsp;uncji, 16&nbsp;mm</li><li>5000 kompletnych zestawów</li></ul>
-          <div class="ak-kol__buy">
-            <p class="ak-kol__price"><b>429&nbsp;zł</b><span>„Bursztynowa Komnata” na&nbsp;początek,<br>potem co miesiąc za 499&nbsp;zł</span></p>
-            <a class="ak-btn" href="https://azaurum.pl/magia_zlota,42" aria-label="Zobacz kolekcję Magia Złota">Zobacz kolekcję<svg class="ak-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </div>
-      </article>
-      <article class="ak-kol" id="szczescie" style="--k:#1f4b3b">
-        <a class="ak-kol__pic ak-kol__pic--karta" href="https://azaurum.pl/zloto_na_szczescie,33" tabindex="-1" aria-hidden="true"><img src="img/koniczyna.webp" alt="Złota sztabka Koniczynka na szczęście" width="483" height="820" loading="lazy"></a>
-        <div class="ak-kol__txt">
-          <h3>Złoto na Szczęście</h3>
-          <p class="ak-kol__hook">Pięć złotych talizmanów</p>
-          <p class="ak-kol__desc">Koniczynka, podkowa, słoń, drzewo obfitości i&nbsp;szczęśliwa siódemka. Dobry wybór na ślub, narodziny i&nbsp;nowy start.</p>
-          <ul class="ak-kol__facts"><li>Złoto próby 999,9</li><li>5&nbsp;sztabek, 1/100&nbsp;uncji</li><li>1999 pełnych kolekcji</li></ul>
-          <div class="ak-kol__buy">
-            <p class="ak-kol__price"><b>429&nbsp;zł</b><span>„Koniczynka na szczęście” na&nbsp;początek,<br>potem co miesiąc za 499&nbsp;zł</span></p>
-            <a class="ak-btn" href="https://azaurum.pl/zloto_na_szczescie,33" aria-label="Zobacz kolekcję Złoto na Szczęście">Zobacz kolekcję<svg class="ak-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </div>
-      </article>
+    <h2 id="ak-h2">Wszystkie kolekcje</h2>
+    <ul class="ak-scs">
+        <li><a class="ak-sc ak-sc--kolo" href="https://azaurum.pl/kolekcja_classic_auto,44">
+          <span class="ak-sc__pic"><img src="img/fiat.webp" alt="Medal Fiat 126p z czerwonym Maluchem, platerowany złotem" width="818" height="820" loading="lazy"></span>
+          <span class="ak-sc__cap"><b>Classic Auto</b><span>od 99&nbsp;zł</span></span>
+          <span class="ak-sc__fa">Medal z&nbsp;miedzi, platerowany czystym złotem<br>12&nbsp;medali, 40&nbsp;mm, 20&nbsp;g<br>3000&nbsp;kolekcji</span></a></li>
+        <li><a class="ak-sc ak-sc--sztabka" href="https://azaurum.pl/historia_zlotych_euro,35">
+          <span class="ak-sc__pic"><img src="img/euro.webp" alt="Złota moneta Watykan 2002 z Janem Pawłem II" width="820" height="489" loading="lazy"></span>
+          <span class="ak-sc__cap"><b>Historia Złotych Euro</b><span>od 259&nbsp;zł</span></span>
+          <span class="ak-sc__fa">Złoto próby 9999<br>1/200&nbsp;uncji, 15,2&nbsp;×&nbsp;8,6&nbsp;mm<br>7500 zestawów na świecie</span></a></li>
+        <li><a class="ak-sc ak-sc--kolo" href="https://azaurum.pl/250_lat_usa,37">
+          <span class="ak-sc__pic"><img src="img/usa.webp" alt="Złota moneta Statua Wolności z kolekcji 250 lat USA" width="820" height="816" loading="lazy"></span>
+          <span class="ak-sc__cap"><b>250&nbsp;lat USA</b><span>od 259&nbsp;zł</span></span>
+          <span class="ak-sc__fa">Złoto próby 999<br>12&nbsp;monet, 1/200&nbsp;uncji, 13,92&nbsp;mm<br>2500 kompletnych zestawów</span></a></li>
+        <li><a class="ak-sc ak-sc--karta" href="https://azaurum.pl/10przykazan,38">
+          <span class="ak-sc__pic"><img src="img/dekalog.webp" alt="Złoty numizmat z pierwszym przykazaniem" width="584" height="820" loading="lazy"></span>
+          <span class="ak-sc__cap"><b>Dziesięć Przykazań</b><span>od 299&nbsp;zł</span></span>
+          <span class="ak-sc__fa">Złoto próby 999<br>10&nbsp;numizmatów, 1/200&nbsp;uncji, 30&nbsp;×&nbsp;42&nbsp;mm<br>1000 kompletnych zestawów</span></a></li>
+        <li><a class="ak-sc ak-sc--kolo" href="https://azaurum.pl/magia_zlota,42">
+          <span class="ak-sc__pic"><img src="img/magia.webp" alt="Złota moneta Bursztynowa Komnata z orłem" width="820" height="818" loading="lazy"></span>
+          <span class="ak-sc__cap"><b>Magia Złota</b><span>od 429&nbsp;zł</span></span>
+          <span class="ak-sc__fa">Złoto próby 9999<br>12&nbsp;monet, 1/100&nbsp;uncji, 16&nbsp;mm<br>5000 kompletnych zestawów</span></a></li>
+        <li><a class="ak-sc ak-sc--karta" href="https://azaurum.pl/zloto_na_szczescie,33">
+          <span class="ak-sc__pic"><img src="img/koniczyna.webp" alt="Złota sztabka Koniczynka na szczęście" width="483" height="820" loading="lazy"></span>
+          <span class="ak-sc__cap"><b>Złoto na Szczęście</b><span>od 429&nbsp;zł</span></span>
+          <span class="ak-sc__fa">Złoto próby 999,9<br>5&nbsp;sztabek, 1/100&nbsp;uncji<br>1999 pełnych kolekcji</span></a></li>
+    </ul>
   </div>
 </section>
 
@@ -398,6 +363,19 @@ display:flex; flex-direction:column; align-items:center; color:#fff; font-size:1
 </div>
 </footer>
 <script>
+(function(){
+  var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,v=document.querySelector('.ak-film__v'),b=document.querySelector('.ak-film__b');
+  function st(){b.classList.toggle('off',v.paused);b.setAttribute('aria-label',v.paused?'Odtwórz film':'Zatrzymaj film');}
+  if(v&&b){v.muted=true;v.addEventListener('play',st);v.addEventListener('pause',st);b.addEventListener('click',function(){v.paused?v.play():v.pause();});
+    if(rm){v.removeAttribute('autoplay');v.pause();}else{var p=v.play();if(p&&p.catch)p.catch(st);}st();}
+  var r=document.querySelector('.ak-rv');if(!r)return;
+  var c=[].slice.call(r.querySelectorAll('.ak-rv__c')),d=r.querySelectorAll('.ak-rv__d i'),q=0;r.classList.add('on');
+  function go(){q=0;var h=r.querySelector('.ak-rv__s').offsetHeight,y=-r.getBoundingClientRect().top/h,n=c.length,a=0;
+    c.forEach(function(e,i){var p=i?Math.max(0,Math.min(1,y-i+1)):1;e.style.clipPath=p>=1?'none':'inset('+(100-p*100).toFixed(3)+'% 0 0 0)';e.style.visibility=p<=0||(i<n-1&&y>=i+1)?'hidden':'visible';e.classList.toggle('wait',p<.72);if(p>.5)a=i;});
+    for(var i=0;i<d.length;i++)d[i].className=i===a?'a':'';}
+  function rq(){if(!q)q=requestAnimationFrame(go);}
+  addEventListener('scroll',rq,{passive:true});addEventListener('resize',rq);go();
+})();
 /* sklep ma <base href="//azaurum.pl/">, więc linki "#..." przewijamy ręcznie */
 (function(){document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.ak-page a[href^="#"]');if(!a)return;var t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();var y=window.pageYOffset;t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});setTimeout(function(){if(window.pageYOffset===y)t.scrollIntoView();},600);});})();
 </script>
