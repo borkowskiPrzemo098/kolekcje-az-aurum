@@ -2,11 +2,9 @@
 <html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kolekcje numizmatyczne AZ Aurum</title><meta name="description" content="Sześć limitowanych kolekcji numizmatycznych AZ Aurum: od aut PRL-u po złote monety i sztabki. Wybierz swoją, pierwszy numizmat już od 99 zł.">
 <meta property="og:title" content="Kolekcje numizmatyczne AZ Aurum"><meta property="og:description" content="Sześć limitowanych kolekcji numizmatycznych AZ Aurum: od aut PRL-u po złote monety i sztabki. Wybierz swoją, pierwszy numizmat już od 99 zł."><meta property="og:type" content="website">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+  
 <style>body{margin:0}
-.ak-page{--navy:#14233f;--navy-d:#0c172c;--gold:#b98a2f;--gold-l:#e7c374;--bg:#fbfaf6;--soft:#f0ede4;--ink:#1a2338;--mut:#535b6e;--line:#dcd7ca;--disp:'Marcellus',Georgia,serif;--body:'Mulish',system-ui,sans-serif;
+.ak-page{--navy:#14233f;--navy-d:#0c172c;--gold:#b98a2f;--gold-l:#e7c374;--bg:#fbfaf6;--soft:#f0ede4;--ink:#1a2338;--mut:#535b6e;--line:#dcd7ca;--disp:'AK Gill Sans','Gill Sans','Gill Sans MT',Arial,sans-serif;--body:'AK Gill Sans','Gill Sans','Gill Sans MT',Arial,sans-serif;
 display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 var(--body)!important;overflow-x:clip;-webkit-font-smoothing:antialiased}
 .ak-page *{box-sizing:border-box;line-height:inherit}
 .ak-page ::selection{background:var(--gold-l);color:var(--navy-d)}
@@ -40,11 +38,14 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
 .ak-page .ak-film{position:relative;height:min(calc(100svh - 170px),44vw);min-height:440px;overflow:hidden;background:#17130f;color:#fff}
 .ak-film__v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .ak-film::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 50% 50%,rgba(10,7,4,.58),rgba(10,7,4,.16) 100%);pointer-events:none}
-@font-face{font-family:'AK Gill Sans';src:url(img/gillsans-medium.woff2) format('woff2');font-weight:500;font-display:swap}
-@font-face{font-family:'AK Gill Sans';src:url(img/gillsans-bold.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'AK Gill Hero';src:url(img/gillsans-medium.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'AK Gill Hero';src:url(img/gillsans-bold.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'AK Gill Sans';src:url(img/gillsans-medium.woff2) format('woff2');font-weight:500;font-display:swap;size-adjust:106%}
+@font-face{font-family:'AK Gill Sans';src:url(img/gillsans-bold.woff2) format('woff2');font-weight:700;font-display:swap;size-adjust:106%}
+.az-lp-footer,.az-lp-footer *{font-family:'AK Gill Sans','Gill Sans','Gill Sans MT',Arial,sans-serif!important}
 .ak-page .ak-film h1 span,.ak-page .ak-film h1 b{display:block;font-family:inherit;color:inherit}.ak-page .ak-film h1 span{font-weight:500;font-size:.62em;letter-spacing:.045em;margin-bottom:.3em}.ak-page .ak-film h1 b{font-weight:700}
 .ak-film__t{position:absolute;inset:0;z-index:1;display:grid;place-items:center;padding:0 18px}
-.ak-page .ak-film h1{font-family:'AK Gill Sans','Gill Sans','Gill Sans MT',sans-serif;font-weight:500;line-height:1.14!important;color:#fff;text-align:center;font-size:clamp(2.1rem,5.600vw,5.4rem);text-shadow:0 1px 3px rgba(0,0,0,.35),0 2px 30px rgba(0,0,0,.6)}
+.ak-page .ak-film h1{font-family:'AK Gill Hero','Gill Sans','Gill Sans MT',sans-serif;font-weight:500;line-height:1.14!important;color:#fff;text-align:center;font-size:clamp(2.1rem,5.600vw,5.4rem);text-shadow:0 1px 3px rgba(0,0,0,.35),0 2px 30px rgba(0,0,0,.6)}
 .ak-page .ak-film__b{position:absolute;right:clamp(14px,2vw,28px);bottom:clamp(14px,2vw,26px);z-index:2;width:46px;height:46px;padding:11px;border:1px solid rgba(255,255,255,.65);border-radius:50%;background:rgba(20,14,8,.4);color:#fff;cursor:pointer;line-height:0}
 .ak-film__b:hover{background:#fff;color:var(--navy)}
 .ak-film__b:focus-visible{outline:3px solid var(--gold-l);outline-offset:3px}
@@ -77,6 +78,7 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
 
 .ak-page .ak-all{padding:clamp(56px,7vw,104px) 0;scroll-margin-top:0}
 .ak-page .ak-all h2{margin-bottom:clamp(24px,3vw,40px)}
+.ak-sc__fa i{display:block;font-style:normal;text-wrap:balance}
 .ak-sc__fa{display:block;margin-top:6px;color:var(--mut);font-size:.98rem;line-height:1.5}
 .ak-page .ak-scs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3vw,44px) clamp(14px,1.7vw,24px)}
 .ak-page .ak-sc{display:block;color:var(--navy)}
@@ -161,7 +163,7 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
 <section class="ak-film" aria-labelledby="ak-h1">
   <video class="ak-film__v" autoplay muted loop playsinline preload="auto" poster="img/film-plakat.webp" aria-hidden="true" tabindex="-1">
     <source media="(max-width:700px)" src="img/film-pion.mp4" type="video/mp4"><source src="img/film.mp4" type="video/mp4"></video>
-  <div class="ak-film__t"><h1 id="ak-h1"><span>SZEŚĆ KOLEKCJI AZ&nbsp;AURUM</span> <b>Od której zaczniesz?</b></h1></div>
+  <div class="ak-film__t"><h1 id="ak-h1"><span>ŚWIAT KOLEKCJI AZ&nbsp;AURUM</span> <b>Od której zaczniesz?</b></h1></div>
   <button class="ak-film__b" type="button" aria-label="Zatrzymaj film"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path class="p2" d="M8 5l11 7-11 7z" fill="currentColor"/></svg></button>
 </section>
 
@@ -204,27 +206,27 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
         <li><a class="ak-sc ak-sc--kolo" href="https://azaurum.pl/kolekcja_classic_auto,44">
           <span class="ak-sc__pic"><img src="img/fiat.webp" alt="Medal Fiat 126p z czerwonym Maluchem, platerowany złotem" width="818" height="820" loading="lazy"></span>
           <span class="ak-sc__cap"><b>Classic Auto</b><span>od 99&nbsp;zł</span></span>
-          <span class="ak-sc__fa">Medal z&nbsp;miedzi, platerowany czystym złotem<br>12&nbsp;medali, 40&nbsp;mm, 20&nbsp;g<br>3000&nbsp;kolekcji</span></a></li>
+          <span class="ak-sc__fa"><i>Medal z&nbsp;miedzi, platerowany czystym złotem</i><i>12&nbsp;medali, 40&nbsp;mm, 20&nbsp;g</i><i>3000&nbsp;kolekcji</i></span></a></li>
         <li><a class="ak-sc ak-sc--sztabka" href="https://azaurum.pl/historia_zlotych_euro,35">
           <span class="ak-sc__pic"><img src="img/euro.webp" alt="Złota moneta Watykan 2002 z Janem Pawłem II" width="820" height="489" loading="lazy"></span>
           <span class="ak-sc__cap"><b>Historia Złotych Euro</b><span>od 259&nbsp;zł</span></span>
-          <span class="ak-sc__fa">Złoto próby 9999<br>1/200&nbsp;uncji, 15,2&nbsp;×&nbsp;8,6&nbsp;mm<br>7500 zestawów na świecie</span></a></li>
+          <span class="ak-sc__fa"><i>Złoto próby 9999</i><i>1/200&nbsp;uncji, 15,2&nbsp;×&nbsp;8,6&nbsp;mm</i><i>7500 zestawów na świecie</i></span></a></li>
         <li><a class="ak-sc ak-sc--kolo" href="https://azaurum.pl/250_lat_usa,37">
           <span class="ak-sc__pic"><img src="img/usa.webp" alt="Złota moneta Statua Wolności z kolekcji 250 lat USA" width="820" height="816" loading="lazy"></span>
           <span class="ak-sc__cap"><b>250&nbsp;lat USA</b><span>od 259&nbsp;zł</span></span>
-          <span class="ak-sc__fa">Złoto próby 999<br>12&nbsp;monet, 1/200&nbsp;uncji, 13,92&nbsp;mm<br>2500 kompletnych zestawów</span></a></li>
+          <span class="ak-sc__fa"><i>Złoto próby 999</i><i>12&nbsp;monet, 1/200&nbsp;uncji, 13,92&nbsp;mm</i><i>2500 kompletnych zestawów</i></span></a></li>
         <li><a class="ak-sc ak-sc--karta" href="https://azaurum.pl/10przykazan,38">
           <span class="ak-sc__pic"><img src="img/dekalog.webp" alt="Złoty numizmat z pierwszym przykazaniem" width="584" height="820" loading="lazy"></span>
           <span class="ak-sc__cap"><b>Dziesięć Przykazań</b><span>od 299&nbsp;zł</span></span>
-          <span class="ak-sc__fa">Złoto próby 999<br>10&nbsp;numizmatów, 1/200&nbsp;uncji, 30&nbsp;×&nbsp;42&nbsp;mm<br>1000 kompletnych zestawów</span></a></li>
+          <span class="ak-sc__fa"><i>Złoto próby 999</i><i>10&nbsp;numizmatów, 1/200&nbsp;uncji, 30&nbsp;×&nbsp;42&nbsp;mm</i><i>1000 kompletnych zestawów</i></span></a></li>
         <li><a class="ak-sc ak-sc--kolo" href="https://azaurum.pl/magia_zlota,42">
           <span class="ak-sc__pic"><img src="img/magia.webp" alt="Złota moneta Bursztynowa Komnata z orłem" width="820" height="818" loading="lazy"></span>
           <span class="ak-sc__cap"><b>Magia Złota</b><span>od 429&nbsp;zł</span></span>
-          <span class="ak-sc__fa">Złoto próby 9999<br>12&nbsp;monet, 1/100&nbsp;uncji, 16&nbsp;mm<br>5000 kompletnych zestawów</span></a></li>
+          <span class="ak-sc__fa"><i>Złoto próby 9999</i><i>12&nbsp;monet, 1/100&nbsp;uncji, 16&nbsp;mm</i><i>5000 kompletnych zestawów</i></span></a></li>
         <li><a class="ak-sc ak-sc--karta" href="https://azaurum.pl/zloto_na_szczescie,33">
           <span class="ak-sc__pic"><img src="img/koniczyna.webp" alt="Złota sztabka Koniczynka na szczęście" width="483" height="820" loading="lazy"></span>
           <span class="ak-sc__cap"><b>Złoto na Szczęście</b><span>od 429&nbsp;zł</span></span>
-          <span class="ak-sc__fa">Złoto próby 999,9<br>5&nbsp;sztabek, 1/100&nbsp;uncji<br>1999 pełnych kolekcji</span></a></li>
+          <span class="ak-sc__fa"><i>Złoto próby 999,9</i><i>5&nbsp;sztabek, 1/100&nbsp;uncji</i><i>1999 pełnych kolekcji</i></span></a></li>
     </ul>
   </div>
 </section>
