@@ -37,25 +37,21 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
 .ak-top__tel b{display:block;font-size:1.08rem;line-height:1.2;white-space:nowrap;font-variant-numeric:tabular-nums}
 .ak-top__tel small{display:block;font-size:.82rem;line-height:1.3;color:var(--mut);white-space:nowrap}
 
-.ak-page .ak-hero{position:relative;padding:clamp(30px,3.6vw,52px) 0 clamp(44px,5vw,76px);background:var(--navy-d) url(img/kamien.webp) center/cover}
-.ak-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,19,38,.86),rgba(10,19,38,.8) 300px,rgba(10,19,38,.15) 480px,rgba(10,19,38,.5))}
-.ak-hero>*{position:relative}
-.ak-hero__head{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px 56px;align-items:end;margin-bottom:clamp(22px,2.6vw,36px)}
-.ak-page .ak-hero h1{color:#fff}
-.ak-hero__head p{color:#dfe4ef;max-width:44ch;font-size:1.08rem;padding-bottom:.35em}
-.ak-page .ak-scs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.5vw,22px)}
-.ak-page .ak-sc{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;border-radius:6px;background:#0a1120;color:#fff;box-shadow:0 22px 40px -18px rgba(0,0,0,.8)}
-.ak-sc::after{content:"";position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 1px rgba(231,195,116,.5);transition:box-shadow .35s;pointer-events:none}
-.ak-sc:hover::after{box-shadow:inset 0 0 0 3px var(--gold-l)}
-.ak-page .ak-sc__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.16,1,.3,1)}
-.ak-sc:hover .ak-sc__bg{transform:scale(1.06)}
-.ak-page .ak-sc__num{position:absolute;left:50%;bottom:24%;width:auto;height:64%;transform:translateX(-50%);transform-origin:50% 100%;filter:drop-shadow(0 10px 12px rgba(0,0,0,.65));transition:transform .6s cubic-bezier(.16,1,.3,1)}
-.ak-page .ak-sc--sztabka .ak-sc__num{height:48%}
-.ak-page .ak-sc--karta .ak-sc__num{height:67%}
-.ak-sc:hover .ak-sc__num{transform:translateX(-50%) scale(1.05)}
-.ak-sc__cap{position:absolute;inset:auto 0 0;display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:44px clamp(14px,1.5vw,22px) clamp(11px,1.1vw,16px);background:linear-gradient(0deg,rgba(5,9,18,.94) 30%,rgba(5,9,18,0))}
-.ak-sc__cap b{font-family:var(--disp);font-weight:400;font-size:clamp(1.15rem,1.9vw,1.6rem);line-height:1.15}
-.ak-sc__cap span{color:var(--gold-l);font-weight:700;font-size:1.1rem;line-height:1.2;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ak-page .ak-hero{padding:clamp(34px,4.5vw,68px) 0 clamp(30px,3.5vw,52px)}
+.ak-hero__head{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px 56px;align-items:end;margin-bottom:clamp(26px,3.4vw,50px)}
+.ak-hero__head p{color:var(--mut);max-width:44ch;font-size:1.08rem;padding-bottom:.35em}
+.ak-page .ak-scs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3vw,44px) clamp(14px,1.7vw,24px)}
+.ak-page .ak-sc{display:block;color:var(--navy)}
+.ak-sc__pic{position:relative;display:grid;place-items:center;aspect-ratio:8/7;overflow:hidden;background:#17130f url(img/zamsz.webp) center/cover}
+.ak-sc__pic::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 70% at 40% 36%,rgba(255,232,200,.24),rgba(255,232,200,0) 100%),radial-gradient(95% 95% at 45% 42%,rgba(0,0,0,0) 40%,rgba(0,0,0,.6))}
+.ak-page .ak-sc__pic img{position:absolute;inset:0;margin:auto;width:auto;height:70%;max-width:none;filter:drop-shadow(1px 2px 1px rgba(0,0,0,.75)) drop-shadow(7px 11px 9px rgba(0,0,0,.55)) drop-shadow(20px 32px 30px rgba(0,0,0,.45));transition:transform .9s cubic-bezier(.16,1,.3,1)}
+.ak-page .ak-sc--sztabka .ak-sc__pic img{width:72%;height:auto}
+.ak-page .ak-sc--karta .ak-sc__pic img{height:76%}
+.ak-sc:hover .ak-sc__pic img{transform:scale(1.035)}
+.ak-sc__cap{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 14px;padding-top:16px}
+.ak-sc__cap b{font-family:var(--disp);font-weight:400;font-size:clamp(1.25rem,1.9vw,1.62rem);line-height:1.2;text-decoration:underline transparent;text-decoration-thickness:1px;text-underline-offset:6px;transition:text-decoration-color .3s}
+.ak-sc:hover .ak-sc__cap b{text-decoration-color:var(--gold)}
+.ak-sc__cap span{color:#755210;font-weight:700;font-size:1.08rem;line-height:1.3;white-space:nowrap;font-variant-numeric:tabular-nums}
 
 .ak-list{padding:clamp(36px,4.500vw,64px) 0 clamp(56px,7vw,104px);scroll-margin-top:10px}
 .ak-page .ak-list h2{margin-bottom:clamp(24px,3vw,40px)}
@@ -120,8 +116,7 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
 
 @media (max-width:900px){
 .ak-hero__head{grid-template-columns:1fr}
-.ak-page .ak-sc{aspect-ratio:1}.ak-page .ak-sc__bg{height:88%}.ak-page .ak-sc__num{bottom:33%;height:58%}.ak-page .ak-sc--karta .ak-sc__num{height:60%}.ak-page .ak-sc--sztabka .ak-sc__num{height:40%}
-.ak-sc__cap{flex-direction:column;align-items:flex-start;gap:3px}
+.ak-sc__cap b{flex-basis:100%}
 .ak-kol,.ak-kol:nth-of-type(even){grid-template-columns:minmax(0,1fr)}
 .ak-kol:nth-of-type(even) .ak-kol__pic{order:0}
 .ak-kol__pic{min-height:320px}.ak-kol__pic--karta img{height:270px!important}
@@ -134,10 +129,9 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
 .ak-top__in{min-height:68px;gap:12px}.ak-top__logo img{width:138px}
 .ak-page .ak-top__cta{display:none}.ak-top__tel small{display:none}.ak-top__tel b{font-size:1rem}.ak-top__tel svg{width:20px;height:20px}
 .ak-page .ak-hero{padding-top:26px}
-.ak-page .ak-scs{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.ak-page .ak-sc{aspect-ratio:2/3}.ak-page .ak-sc__bg{height:84%}
-.ak-page .ak-sc__num{height:auto;width:80%;bottom:35%}.ak-page .ak-sc--sztabka .ak-sc__num{height:auto;width:88%}.ak-page .ak-sc--karta .ak-sc__num{height:56%;width:auto}
-.ak-sc__cap{padding:34px 12px 12px}.ak-sc__cap b{font-size:1.14rem}.ak-sc__cap span{font-size:1.02rem}
+.ak-page .ak-scs{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}
+.ak-sc__cap{padding-top:10px}.ak-sc__cap b{font-size:1.14rem;flex-basis:100%}.ak-sc__cap span{font-size:1rem}
+.ak-sc__pic{aspect-ratio:1/1}.ak-page .ak-sc--kolo .ak-sc__pic img{height:72%}.ak-page .ak-sc--sztabka .ak-sc__pic img{width:82%}
 .ak-page .ak-gw__pts{grid-template-columns:1fr}
 .ak-hero__head p{font-size:1rem}
 .ak-kol__pic{min-height:270px;padding:22px}.ak-kol__pic--karta img{height:228px!important}.ak-kol__pic--kolo img{width:220px!important}
@@ -163,28 +157,22 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
   </div>
   <div class="ak-wrap"><ul class="ak-scs" aria-label="Kolekcje">
         <li><a class="ak-sc ak-sc--kolo" href="https://azaurum.pl/kolekcja_classic_auto,44">
-          <img class="ak-sc__bg" src="img/scena-classic.webp" alt="" width="1200" height="900">
-          <img class="ak-sc__num" src="img/fiat.webp" alt="Medal Fiat 126p z czerwonym Maluchem, platerowany złotem" width="818" height="820" fetchpriority="high">
+          <span class="ak-sc__pic"><img src="img/fiat.webp" alt="Medal Fiat 126p z czerwonym Maluchem, platerowany złotem" width="818" height="820" fetchpriority="high"></span>
           <span class="ak-sc__cap"><b>Classic Auto</b><span>od 99&nbsp;zł</span></span></a></li>
         <li><a class="ak-sc ak-sc--sztabka" href="https://azaurum.pl/historia_zlotych_euro,35">
-          <img class="ak-sc__bg" src="img/scena-euro.webp" alt="" width="1200" height="900">
-          <img class="ak-sc__num" src="img/euro.webp" alt="Złota moneta Watykan 2002 z Janem Pawłem II" width="820" height="489" fetchpriority="high">
+          <span class="ak-sc__pic"><img src="img/euro.webp" alt="Złota moneta Watykan 2002 z Janem Pawłem II" width="820" height="489" fetchpriority="high"></span>
           <span class="ak-sc__cap"><b>Historia Złotych Euro</b><span>od 259&nbsp;zł</span></span></a></li>
         <li><a class="ak-sc ak-sc--kolo" href="https://azaurum.pl/250_lat_usa,37">
-          <img class="ak-sc__bg" src="img/scena-usa.webp" alt="" width="1200" height="900">
-          <img class="ak-sc__num" src="img/usa.webp" alt="Złota moneta Statua Wolności z kolekcji 250 lat USA" width="820" height="816" fetchpriority="high">
+          <span class="ak-sc__pic"><img src="img/usa.webp" alt="Złota moneta Statua Wolności z kolekcji 250 lat USA" width="820" height="816" fetchpriority="high"></span>
           <span class="ak-sc__cap"><b>250&nbsp;lat USA</b><span>od 259&nbsp;zł</span></span></a></li>
         <li><a class="ak-sc ak-sc--karta" href="https://azaurum.pl/10przykazan,38">
-          <img class="ak-sc__bg" src="img/scena-dekalog.webp" alt="" width="1200" height="900">
-          <img class="ak-sc__num" src="img/dekalog.webp" alt="Złoty numizmat z pierwszym przykazaniem" width="584" height="820" fetchpriority="high">
+          <span class="ak-sc__pic"><img src="img/dekalog.webp" alt="Złoty numizmat z pierwszym przykazaniem" width="584" height="820" fetchpriority="high"></span>
           <span class="ak-sc__cap"><b>Dziesięć Przykazań</b><span>od 299&nbsp;zł</span></span></a></li>
         <li><a class="ak-sc ak-sc--kolo" href="https://azaurum.pl/magia_zlota,42">
-          <img class="ak-sc__bg" src="img/scena-magia.webp" alt="" width="1200" height="900">
-          <img class="ak-sc__num" src="img/magia.webp" alt="Złota moneta Bursztynowa Komnata z orłem" width="820" height="818" fetchpriority="high">
+          <span class="ak-sc__pic"><img src="img/magia.webp" alt="Złota moneta Bursztynowa Komnata z orłem" width="820" height="818" fetchpriority="high"></span>
           <span class="ak-sc__cap"><b>Magia Złota</b><span>od 429&nbsp;zł</span></span></a></li>
         <li><a class="ak-sc ak-sc--karta" href="https://azaurum.pl/zloto_na_szczescie,33">
-          <img class="ak-sc__bg" src="img/scena-szczescie.webp" alt="" width="1200" height="900">
-          <img class="ak-sc__num" src="img/koniczyna.webp" alt="Złota sztabka Koniczynka na szczęście" width="483" height="820" fetchpriority="high">
+          <span class="ak-sc__pic"><img src="img/koniczyna.webp" alt="Złota sztabka Koniczynka na szczęście" width="483" height="820" fetchpriority="high"></span>
           <span class="ak-sc__cap"><b>Złoto na Szczęście</b><span>od 429&nbsp;zł</span></span></a></li>
   </ul></div>
 </section>
