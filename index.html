@@ -37,22 +37,25 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
 .ak-top__tel b{display:block;font-size:1.08rem;line-height:1.2;white-space:nowrap;font-variant-numeric:tabular-nums}
 .ak-top__tel small{display:block;font-size:.82rem;line-height:1.3;color:var(--mut);white-space:nowrap}
 
-.ak-hero{padding:clamp(30px,4vw,56px) 0 clamp(40px,5vw,72px)}
-.ak-hero__head{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px 56px;align-items:end;margin-bottom:clamp(24px,3vw,40px)}
-.ak-hero__head p{color:var(--mut);max-width:44ch;font-size:1.08rem;padding-bottom:.35em}
-.ak-case{padding:clamp(10px,1.1vw,16px);border-radius:10px;background:linear-gradient(160deg,#4a2f20,#2b1a11 55%,#3b2418);box-shadow:0 34px 60px -30px rgba(20,20,40,.6),inset 0 1px 0 rgba(255,220,170,.28)}
-.ak-case__in{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-radius:4px;padding:clamp(18px,2vw,30px) clamp(8px,1vw,18px) clamp(18px,1.800vw,26px)!important;background:radial-gradient(120% 130% at 50% 0,#223a66 0,var(--navy) 48%,var(--navy-d) 100%);box-shadow:inset 0 6px 22px rgba(0,0,0,.65),inset 0 0 0 1px rgba(231,195,116,.3)}
-.ak-well{display:flex;flex-direction:column;align-items:center;height:100%;padding:0 8px;color:#fff!important;text-align:center}
-.ak-well__cut{position:relative;display:grid;place-items:center;width:100%;max-width:176px;aspect-ratio:1;margin-bottom:16px}
-.ak-well__cut::before{content:"";position:absolute;inset:0;margin:auto;border-radius:50%;background:#091226;box-shadow:inset 0 9px 16px rgba(0,0,0,.85),0 1px 0 rgba(255,255,255,.16)}
-.ak-well--sztabka .ak-well__cut::before{inset:17% 0;border-radius:12px}
-.ak-well--karta .ak-well__cut::before{inset:0 14%;border-radius:12px}
-.ak-well__cut img{position:relative;width:89%!important;transition:transform .55s cubic-bezier(.16,1,.3,1),filter .55s;filter:drop-shadow(0 5px 6px rgba(0,0,0,.6))}
-.ak-well--karta .ak-well__cut img{position:absolute;inset:0;margin:auto;width:auto!important;height:91%!important}
-.ak-well--sztabka .ak-well__cut img{width:92%!important}
-.ak-well:hover img,.ak-well:focus-visible img{transform:translateY(-9px) scale(1.06);filter:drop-shadow(0 20px 14px rgba(0,0,0,.6))}
-.ak-well b{font-family:var(--disp);font-weight:400;font-size:clamp(1.02rem,1.45vw,1.28rem);line-height:1.18;text-wrap:balance;min-height:2.36em;display:grid;place-items:center}
-.ak-well__p{margin-top:7px;color:var(--gold-l);font-weight:700;font-size:1.04rem;line-height:1.3;font-variant-numeric:tabular-nums}
+.ak-page .ak-hero{position:relative;padding:clamp(30px,3.6vw,52px) 0 clamp(44px,5vw,76px);background:var(--navy-d) url(img/kamien.webp) center/cover}
+.ak-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,19,38,.86),rgba(10,19,38,.8) 300px,rgba(10,19,38,.15) 480px,rgba(10,19,38,.5))}
+.ak-hero>*{position:relative}
+.ak-hero__head{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px 56px;align-items:end;margin-bottom:clamp(22px,2.6vw,36px)}
+.ak-page .ak-hero h1{color:#fff}
+.ak-hero__head p{color:#dfe4ef;max-width:44ch;font-size:1.08rem;padding-bottom:.35em}
+.ak-page .ak-scs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.5vw,22px)}
+.ak-page .ak-sc{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;border-radius:6px;background:#0a1120;color:#fff;box-shadow:0 22px 40px -18px rgba(0,0,0,.8)}
+.ak-sc::after{content:"";position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 1px rgba(231,195,116,.5);transition:box-shadow .35s;pointer-events:none}
+.ak-sc:hover::after{box-shadow:inset 0 0 0 3px var(--gold-l)}
+.ak-page .ak-sc__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.16,1,.3,1)}
+.ak-sc:hover .ak-sc__bg{transform:scale(1.06)}
+.ak-page .ak-sc__num{position:absolute;left:50%;bottom:24%;width:auto;height:64%;transform:translateX(-50%);transform-origin:50% 100%;filter:drop-shadow(0 10px 12px rgba(0,0,0,.65));transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.ak-page .ak-sc--sztabka .ak-sc__num{height:48%}
+.ak-page .ak-sc--karta .ak-sc__num{height:67%}
+.ak-sc:hover .ak-sc__num{transform:translateX(-50%) scale(1.05)}
+.ak-sc__cap{position:absolute;inset:auto 0 0;display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:44px clamp(14px,1.5vw,22px) clamp(11px,1.1vw,16px);background:linear-gradient(0deg,rgba(5,9,18,.94) 30%,rgba(5,9,18,0))}
+.ak-sc__cap b{font-family:var(--disp);font-weight:400;font-size:clamp(1.15rem,1.9vw,1.6rem);line-height:1.15}
+.ak-sc__cap span{color:var(--gold-l);font-weight:700;font-size:1.1rem;line-height:1.2;white-space:nowrap;font-variant-numeric:tabular-nums}
 
 .ak-list{padding:clamp(36px,4.500vw,64px) 0 clamp(56px,7vw,104px);scroll-margin-top:10px}
 .ak-page .ak-list h2{margin-bottom:clamp(24px,3vw,40px)}
@@ -90,12 +93,17 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
 .ak-page .ak-help__tel{font-family:var(--disp);font-size:clamp(2.3rem,4.400vw,3.5rem);line-height:1.1;color:var(--gold-l);white-space:nowrap}
 .ak-help__tel small{display:block;margin-top:6px;font:400 1rem/1.4 var(--body);color:#cfd6e6}
 .ak-page .ak-help__tel:hover{color:#fff}
-.ak-safe{padding:clamp(52px,6.500vw,96px) 0}
-.ak-safe__in,.ak-note__in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px clamp(28px,5vw,80px)}
-.ak-safe dl>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:4px 28px;padding:18px 0;border-top:1px solid var(--line)}
-.ak-safe dl>div:last-child{border-bottom:1px solid var(--line)}
-.ak-safe dt{font-family:var(--disp);font-size:1.32rem;line-height:1.3;color:var(--navy);font-weight:400}
-.ak-safe dd{color:var(--mut)}
+.ak-gw{padding:clamp(48px,5.500vw,80px) 0}
+.ak-gw__box{max-width:680px;margin:0 auto;background:var(--navy);color:#fff;border-radius:10px;padding:clamp(30px,4vw,44px) clamp(20px,3vw,40px);text-align:center;box-shadow:0 26px 46px -26px rgba(12,23,44,.7)}
+.ak-gw__ic{width:58px;height:58px;margin:0 auto 14px;border:1.5px solid rgba(231,195,116,.6);border-radius:50%;display:grid;place-items:center;color:var(--gold-l)}
+.ak-gw__ic svg{width:29px;height:29px}
+.ak-page .ak-gw h2{color:#fff;text-align:center;font-size:clamp(1.8rem,3vw,2.300rem)}
+.ak-page .ak-gw__sub{text-align:center;color:var(--gold-l);font-weight:700;font-size:1.12rem;margin:4px 0 24px}
+.ak-page .ak-gw__pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:28px}
+.ak-gw__pts li{display:flex;flex-direction:column;align-items:center;gap:10px;font-weight:700;font-size:1rem;line-height:1.35!important;text-align:center}
+.ak-gw__pts svg{width:30px;height:30px;color:var(--gold-l)}
+.ak-page .ak-btn--g{background:var(--gold-l);color:var(--navy-d);min-width:250px}
+.ak-page .ak-btn--g:hover{background:#fff}
 .ak-part{background:#fff;padding:34px 0 30px;border-block:1px solid var(--line)!important;overflow:hidden}
 .ak-page .ak-part h2{font-size:1.35rem;text-align:center;margin-bottom:18px;margin-inline:auto}
 .ak-part__v{overflow:hidden}
@@ -104,10 +112,7 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
 .ak-part__g{display:flex;align-items:center;gap:56px;padding-right:56px!important}
 .ak-page .ak-part__g img{height:44px;width:auto;max-width:none}
 @keyframes ak-run{to{transform:translateX(-50%)}}
-.ak-note{padding:clamp(44px,5vw,72px) 0}
-.ak-page .ak-note h2{font-size:1.6rem}
-.ak-note__in>div{display:grid;gap:12px;font-size:.95rem;color:var(--mut)}
-.ak-pays{padding:0 0 clamp(40px,4.500vw,60px)}
+.ak-pays{padding:clamp(34px,4vw,48px) 0 clamp(40px,4.500vw,60px)}
 .ak-page .ak-pays p{text-align:center;font-weight:700;margin-bottom:16px}
 .ak-pays ul{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 .ak-pays li{display:grid;place-items:center;height:54px;padding:8px 16px!important;background:#fff;border:1px solid var(--line);border-radius:4px}
@@ -115,11 +120,12 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
 
 @media (max-width:900px){
 .ak-hero__head{grid-template-columns:1fr}
-.ak-case__in{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:26px}
+.ak-page .ak-sc{aspect-ratio:1}.ak-page .ak-sc__bg{height:88%}.ak-page .ak-sc__num{bottom:33%;height:58%}.ak-page .ak-sc--karta .ak-sc__num{height:60%}.ak-page .ak-sc--sztabka .ak-sc__num{height:40%}
+.ak-sc__cap{flex-direction:column;align-items:flex-start;gap:3px}
 .ak-kol,.ak-kol:nth-of-type(even){grid-template-columns:minmax(0,1fr)}
 .ak-kol:nth-of-type(even) .ak-kol__pic{order:0}
 .ak-kol__pic{min-height:320px}.ak-kol__pic--karta img{height:270px!important}
-.ak-how ol,.ak-safe__in,.ak-note__in{grid-template-columns:1fr}
+.ak-how ol{grid-template-columns:1fr}
 }
 @media (max-width:600px){
 .ak-page h1{font-size:clamp(1.95rem,9.3vw,2.35rem)}
@@ -127,24 +133,19 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
 .ak-page{font-size:17px!important}
 .ak-top__in{min-height:68px;gap:12px}.ak-top__logo img{width:138px}
 .ak-page .ak-top__cta{display:none}.ak-top__tel small{display:none}.ak-top__tel b{font-size:1rem}.ak-top__tel svg{width:20px;height:20px}
-.ak-hero{padding-top:24px}
+.ak-page .ak-hero{padding-top:26px}
+.ak-page .ak-scs{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ak-page .ak-sc{aspect-ratio:2/3}.ak-page .ak-sc__bg{height:84%}
+.ak-page .ak-sc__num{height:auto;width:80%;bottom:35%}.ak-page .ak-sc--sztabka .ak-sc__num{height:auto;width:88%}.ak-page .ak-sc--karta .ak-sc__num{height:56%;width:auto}
+.ak-sc__cap{padding:34px 12px 12px}.ak-sc__cap b{font-size:1.14rem}.ak-sc__cap span{font-size:1.02rem}
+.ak-page .ak-gw__pts{grid-template-columns:1fr}
 .ak-hero__head p{font-size:1rem}
-.ak-case__in{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}
-.ak-well__cut{max-width:132px;margin-bottom:10px}
-.ak-well b{font-size:1.1rem;min-height:0}
-.ak-well__p{margin-top:3px}
 .ak-kol__pic{min-height:270px;padding:22px}.ak-kol__pic--karta img{height:228px!important}.ak-kol__pic--kolo img{width:220px!important}
 .ak-page .ak-kol .ak-btn{width:100%}
-.ak-safe dl>div{grid-template-columns:1fr}
 .ak-page .ak-part__g img{height:36px}.ak-part__g{gap:40px;padding-right:40px!important}
 }
 @media (max-width:420px){
 .ak-page .ak-kol__price{flex-direction:column;align-items:flex-start;gap:8px}.ak-page .ak-kol__price>span{font-size:.94rem}
-}
-@media (prefers-reduced-motion:no-preference) and (min-width:901px){
-.ak-well__cut img{animation:ak-set .9s cubic-bezier(.16,1,.3,1) backwards}
-.ak-case__in li:nth-child(2) img{animation-delay:.07s}.ak-case__in li:nth-child(3) img{animation-delay:.14s}.ak-case__in li:nth-child(4) img{animation-delay:.21s}.ak-case__in li:nth-child(5) img{animation-delay:.28s}.ak-case__in li:nth-child(6) img{animation-delay:.35s}
-@keyframes ak-set{from{transform:translateY(-34px) scale(1.14);filter:drop-shadow(0 40px 18px rgba(0,0,0,.4))}}
 }
 @media (prefers-reduced-motion:reduce){.ak-page *{transition:none!important}.ak-part__t{animation:none}.ak-part__v{overflow-x:auto}}
 </style></head><body>
@@ -160,26 +161,32 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
     <h1 id="ak-h1">Sześć kolekcji.<br>Od której zaczniesz?</h1>
     <p>Wybierz temat bliski Tobie albo osobie, którą chcesz obdarować. Pierwszy numizmat zamawiasz dziś, kolejne przychodzą raz w&nbsp;miesiącu.</p>
   </div>
-  <div class="ak-wrap"><div class="ak-case"><ul class="ak-case__in" aria-label="Kolekcje">
-        <li><a class="ak-well ak-well--kolo" href="https://azaurum.pl/kolekcja_classic_auto,44">
-          <span class="ak-well__cut"><img src="img/fiat.webp" alt="" width="818" height="820" fetchpriority="high"></span>
-          <b>Classic Auto</b><span class="ak-well__p">od 99&nbsp;zł</span></a></li>
-        <li><a class="ak-well ak-well--sztabka" href="https://azaurum.pl/historia_zlotych_euro,35">
-          <span class="ak-well__cut"><img src="img/euro.webp" alt="" width="820" height="489" fetchpriority="high"></span>
-          <b>Historia Złotych Euro</b><span class="ak-well__p">od 259&nbsp;zł</span></a></li>
-        <li><a class="ak-well ak-well--kolo" href="https://azaurum.pl/250_lat_usa,37">
-          <span class="ak-well__cut"><img src="img/usa.webp" alt="" width="820" height="816" fetchpriority="high"></span>
-          <b>250&nbsp;lat USA</b><span class="ak-well__p">od 259&nbsp;zł</span></a></li>
-        <li><a class="ak-well ak-well--karta" href="https://azaurum.pl/10przykazan,38">
-          <span class="ak-well__cut"><img src="img/dekalog.webp" alt="" width="584" height="820" fetchpriority="high"></span>
-          <b>Dziesięć Przykazań</b><span class="ak-well__p">od 299&nbsp;zł</span></a></li>
-        <li><a class="ak-well ak-well--kolo" href="https://azaurum.pl/magia_zlota,42">
-          <span class="ak-well__cut"><img src="img/magia.webp" alt="" width="820" height="818" fetchpriority="high"></span>
-          <b>Magia Złota</b><span class="ak-well__p">od 429&nbsp;zł</span></a></li>
-        <li><a class="ak-well ak-well--karta" href="https://azaurum.pl/zloto_na_szczescie,33">
-          <span class="ak-well__cut"><img src="img/koniczyna.webp" alt="" width="483" height="820" fetchpriority="high"></span>
-          <b>Złoto na Szczęście</b><span class="ak-well__p">od 429&nbsp;zł</span></a></li>
-      </ul></div></div>
+  <div class="ak-wrap"><ul class="ak-scs" aria-label="Kolekcje">
+        <li><a class="ak-sc ak-sc--kolo" href="https://azaurum.pl/kolekcja_classic_auto,44">
+          <img class="ak-sc__bg" src="img/scena-classic.webp" alt="" width="1200" height="900">
+          <img class="ak-sc__num" src="img/fiat.webp" alt="Medal Fiat 126p z czerwonym Maluchem, platerowany złotem" width="818" height="820" fetchpriority="high">
+          <span class="ak-sc__cap"><b>Classic Auto</b><span>od 99&nbsp;zł</span></span></a></li>
+        <li><a class="ak-sc ak-sc--sztabka" href="https://azaurum.pl/historia_zlotych_euro,35">
+          <img class="ak-sc__bg" src="img/scena-euro.webp" alt="" width="1200" height="900">
+          <img class="ak-sc__num" src="img/euro.webp" alt="Złota moneta Watykan 2002 z Janem Pawłem II" width="820" height="489" fetchpriority="high">
+          <span class="ak-sc__cap"><b>Historia Złotych Euro</b><span>od 259&nbsp;zł</span></span></a></li>
+        <li><a class="ak-sc ak-sc--kolo" href="https://azaurum.pl/250_lat_usa,37">
+          <img class="ak-sc__bg" src="img/scena-usa.webp" alt="" width="1200" height="900">
+          <img class="ak-sc__num" src="img/usa.webp" alt="Złota moneta Statua Wolności z kolekcji 250 lat USA" width="820" height="816" fetchpriority="high">
+          <span class="ak-sc__cap"><b>250&nbsp;lat USA</b><span>od 259&nbsp;zł</span></span></a></li>
+        <li><a class="ak-sc ak-sc--karta" href="https://azaurum.pl/10przykazan,38">
+          <img class="ak-sc__bg" src="img/scena-dekalog.webp" alt="" width="1200" height="900">
+          <img class="ak-sc__num" src="img/dekalog.webp" alt="Złoty numizmat z pierwszym przykazaniem" width="584" height="820" fetchpriority="high">
+          <span class="ak-sc__cap"><b>Dziesięć Przykazań</b><span>od 299&nbsp;zł</span></span></a></li>
+        <li><a class="ak-sc ak-sc--kolo" href="https://azaurum.pl/magia_zlota,42">
+          <img class="ak-sc__bg" src="img/scena-magia.webp" alt="" width="1200" height="900">
+          <img class="ak-sc__num" src="img/magia.webp" alt="Złota moneta Bursztynowa Komnata z orłem" width="820" height="818" fetchpriority="high">
+          <span class="ak-sc__cap"><b>Magia Złota</b><span>od 429&nbsp;zł</span></span></a></li>
+        <li><a class="ak-sc ak-sc--karta" href="https://azaurum.pl/zloto_na_szczescie,33">
+          <img class="ak-sc__bg" src="img/scena-szczescie.webp" alt="" width="1200" height="900">
+          <img class="ak-sc__num" src="img/koniczyna.webp" alt="Złota sztabka Koniczynka na szczęście" width="483" height="820" fetchpriority="high">
+          <span class="ak-sc__cap"><b>Złoto na Szczęście</b><span>od 429&nbsp;zł</span></span></a></li>
+  </ul></div>
 </section>
 
 <section class="ak-list" id="kolekcje" aria-labelledby="ak-h2">
@@ -284,31 +291,25 @@ display:block;position:relative;margin:0;background:var(--bg);color:var(--ink);f
   </div>
 </section>
 
-<section class="ak-safe" aria-labelledby="ak-h5">
-  <div class="ak-wrap ak-safe__in">
-    <h2 id="ak-h5">Bezpieczny zakup</h2>
-    <dl>
-      <div><dt>14 dni na decyzję</dt><dd>Oglądasz numizmat w&nbsp;domu i&nbsp;dopiero wtedy decydujesz, czy zostaje.</dd></div>
-      <div><dt>Certyfikat autentyczności</dt><dd>Dołączamy go w&nbsp;pięciu kolekcjach. Monetom z&nbsp;kolekcji Magia Złota towarzyszy opis potwierdzający czystość kruszcu.</dd></div>
-      <div><dt>Oprawa kolekcji gratis</dt><dd>Folder, pudełko, kaseta lub szkatuła, zależnie od kolekcji.</dd></div>
-    </dl>
+<section class="ak-gw" aria-labelledby="ak-h5">
+  <div class="ak-wrap">
+    <div class="ak-gw__box">
+      <div class="ak-gw__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5l8-3z" stroke-width="1.8"/><path d="M8.5 12l2.3 2.3L15.5 9.5" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h2 id="ak-h5">Bezpieczny zakup</h2>
+      <p class="ak-gw__sub">Gwarancja</p>
+      <ul class="ak-gw__pts">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 9h18M8 2v4M16 2v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><text x="12" y="17" text-anchor="middle" font-size="8" font-weight="700" fill="currentColor">14</text></svg><span>14 dni na decyzję</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1 3 5v6c0 5.5 3.8 10.7 9 12 5.2-1.3 9-6.5 9-12V5z"/></svg><span>Bezpieczne płatności</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.9 6 6.6.6-5 4.4 1.5 6.5-6-3.6-6 3.6L7.5 13l-5-4.4 6.6-.6z"/></svg><span>Najwyższa jakość<br>i&nbsp;rzetelna obsługa</span></li>
+      </ul>
+      <a class="ak-btn ak-btn--g" href="#kolekcje">Wybierz kolekcję</a>
+    </div>
   </div>
 </section>
 
 <section class="ak-part" aria-labelledby="ak-h6">
   <h2 id="ak-h6" class="ak-wrap">AZ Aurum – oficjalna dystrybucja</h2>
   <div class="ak-part__v"><div class="ak-part__t"><ul class="ak-part__g"><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/ed4d5f98-9aa4-40cc-b2b8-80fe43c2a348.jpg" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/38344db6-01e3-4daa-9c91-6595a433f4db.png" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/116b518f-2562-452d-b79a-fe00432f0a5a.jpg" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/36ba43e5-ab0d-4934-bcc3-ca21341a2786.png" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/56cb4928-a43b-4f86-add9-2aad6588faac.jpg" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/6b65c510-b205-4bed-aee9-e70e39693401.jpg" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/e40dfc70-92de-496d-a66b-28d96bf2eac6.jpg" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/8ab450e2-0de4-4021-b3ba-0dba0bee6e29.png" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/0bcef759-d14f-49b1-b6b3-10fb1c4655a4.png" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/7cea1bfb-5427-4220-af39-a9f4d54d3ebf.png" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/0c2793dc-15aa-477e-98e2-fdb061b2dfd7.png" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/71896d3f-b8a3-4341-9234-e0ef3216a507.jpg" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/df194d41-964f-473b-abe2-38cf075ab667.png" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/19ac8163-e80a-4788-ac9a-d32351ab60a5.png" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/cd354b7c-09d5-427f-b581-1f55424fc510.png" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/560e764c-f1c8-4ee5-b341-9eb131255a24.png" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/7a99bcea-eede-4ef6-a150-22541c184e3e.jpeg" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/1f0103ff-df32-4f7d-a69f-21a10c38465b.jpg" alt="Logo partnera AZ Aurum" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/1715deb9-21b6-4b41-ab24-dfdabb163503.jpg" alt="Logo partnera AZ Aurum" loading="lazy"></li></ul><ul class="ak-part__g" aria-hidden=true><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/ed4d5f98-9aa4-40cc-b2b8-80fe43c2a348.jpg" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/38344db6-01e3-4daa-9c91-6595a433f4db.png" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/116b518f-2562-452d-b79a-fe00432f0a5a.jpg" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/36ba43e5-ab0d-4934-bcc3-ca21341a2786.png" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/56cb4928-a43b-4f86-add9-2aad6588faac.jpg" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/6b65c510-b205-4bed-aee9-e70e39693401.jpg" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/e40dfc70-92de-496d-a66b-28d96bf2eac6.jpg" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/8ab450e2-0de4-4021-b3ba-0dba0bee6e29.png" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/0bcef759-d14f-49b1-b6b3-10fb1c4655a4.png" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/7cea1bfb-5427-4220-af39-a9f4d54d3ebf.png" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/0c2793dc-15aa-477e-98e2-fdb061b2dfd7.png" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/71896d3f-b8a3-4341-9234-e0ef3216a507.jpg" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/df194d41-964f-473b-abe2-38cf075ab667.png" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/19ac8163-e80a-4788-ac9a-d32351ab60a5.png" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/cd354b7c-09d5-427f-b581-1f55424fc510.png" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/560e764c-f1c8-4ee5-b341-9eb131255a24.png" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/7a99bcea-eede-4ef6-a150-22541c184e3e.jpeg" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/1f0103ff-df32-4f7d-a69f-21a10c38465b.jpg" alt="" loading="lazy"></li><li><img src="https://us-ms.gr-cdn.com/getresponse-VE20M/photos/1715deb9-21b6-4b41-ab24-dfdabb163503.jpg" alt="" loading="lazy"></li></ul></div></div>
-</section>
-
-<section class="ak-note" aria-labelledby="ak-h7">
-  <div class="ak-wrap ak-note__in">
-    <h2 id="ak-h7">Ważna informacja</h2>
-    <div>
-      <p>Zamówienie pierwszego numizmatu oznacza rozpoczęcie wybranej kolekcji. Kolejne numizmaty przychodzą w&nbsp;miesięcznych odstępach, z&nbsp;rachunkiem do opłacenia. Koszt pakowania i&nbsp;wysyłki to 16,95&nbsp;zł.</p>
-      <p>Kolekcję można przerwać lub zawiesić w&nbsp;dowolnym momencie, informując o&nbsp;tym AZ Aurum <span class="ak-nw">e-mailem</span> lub telefonicznie. Każdy numizmat można zwrócić w&nbsp;ciągu 14&nbsp;dni. Koszty przesyłki zwrotnej pokrywa zamawiający.</p>
-      <p>W&nbsp;kolekcjach Classic Auto i&nbsp;250&nbsp;lat USA cena specjalna pierwszego numizmatu obowiązuje pod warunkiem otrzymania i&nbsp;opłacenia co najmniej dwóch numizmatów. W&nbsp;kolekcjach złotych ceny kolejnych numizmatów mogą się zmienić wraz z&nbsp;ceną złota. Pełne warunki znajdują się na stronie każdej kolekcji.</p>
-    </div>
-  </div>
 </section>
 
 <section class="ak-pays" aria-label="Bezpieczne płatności"><div class="ak-wrap"><p>Bezpieczne płatności</p><ul><li><img src="img/pay-tpay.png" alt="Tpay" loading="lazy"></li><li><img src="img/pay-payu.png" alt="PayU" loading="lazy"></li><li><img src="img/pay-paypo.png" alt="PayPo" loading="lazy"></li><li><img src="img/pay-blik.png" alt="BLIK" loading="lazy"></li><li><img src="img/pay-a.png" alt="BLIK Płacę później" loading="lazy"></li><li><img src="img/pay-b.png" alt="Google Pay" loading="lazy"></li><li><img src="img/pay-c.png" alt="Apple Pay" loading="lazy"></li></ul></div></section>
